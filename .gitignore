@@ -1,0 +1,17 @@
+.venv/
+venv/
+
+__pycache__/
+*.py[cod]
+
+dist/
+build/
+*.egg-info/
+
+.ruff_cache/
+.pytest_cache/
+
+.vscode/
+.idea/
+
+.DS_Store

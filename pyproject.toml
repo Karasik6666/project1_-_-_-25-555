@@ -1,0 +1,29 @@
+[tool.poetry]
+name = "project1_Разумейко_Анна_М25-555"
+version = "0.1.0"
+description = "Text adventure game: Labyrinth Treasure."
+authors = ["Student Razumeyko Anna"]
+readme = "README.md"
+packages = [{ include = "labyrinth_game" }]
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.6.0"
+pytest = "^8.0.0"
+
+[tool.poetry.scripts]
+project = "labyrinth_game.main:main"
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
